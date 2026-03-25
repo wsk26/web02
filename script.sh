@@ -21,11 +21,11 @@ cat <<EOF > /etc/network/interfaces
 auto lo
 iface lo inet loopback
 
-auto eth0
-iface eth0 inet static
+auto ens3
+iface ens3 inet static
     address $IP_ADDR/24
     gateway 10.1.20.1
-iface eth0 inet6 static
+iface ens3 inet6 static
     address $IP6_ADDR/64
     gateway 2001:db8:1001:20::1
 EOF
